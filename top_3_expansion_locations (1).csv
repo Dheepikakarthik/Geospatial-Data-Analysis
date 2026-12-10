@@ -1,0 +1,4 @@
+state,Total_Sales,Total_Profit,Total_Orders,Total_Customers,Cities,Sales_Per_Customer,Profit_Margin,Demand_Level,Presence_Level
+Odisha,1630947.15,65875.4,84,24,1,67956.13124999999,4.039088575003794,High Demand,Low Presence
+Kerala,2919596.72,217436.85,145,43,3,67897.5981395349,7.447496036370392,High Demand,Low Presence
+Assam,1047027.77,45669.19,56,16,1,65439.235625,4.361793574968885,High Demand,Low Presence

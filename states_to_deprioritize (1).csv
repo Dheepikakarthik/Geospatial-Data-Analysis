@@ -1,0 +1,3 @@
+state,Total_Sales,Total_Profit,Total_Orders,Total_Customers,Cities,Sales_Per_Customer,Profit_Margin,Demand_Level,Presence_Level
+Uttar Pradesh,5464535.79,-31709.090000000004,447,134,5,40780.11783582089,-0.5802705155308353,Low Demand,High Presence
+Madhya Pradesh,1919311.22,-39590.73,157,45,2,42651.36044444444,-2.0627571801513254,Low Demand,High Presence

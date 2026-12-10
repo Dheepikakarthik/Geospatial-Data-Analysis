@@ -1,0 +1,6 @@
+state,Total_Sales,Total_Profit,Total_Orders,Total_Customers,Cities,Sales_Per_Customer,Profit_Margin,Demand_Level,Presence_Level,Recommendation
+Odisha,1630947.15,65875.4,84,24,1,67956.13124999999,4.039088575003794,High Demand,Low Presence,Potential Expansion
+Kerala,2919596.72,217436.85,145,43,3,67897.5981395349,7.447496036370392,High Demand,Low Presence,Potential Expansion
+Assam,1047027.77,45669.19,56,16,1,65439.235625,4.361793574968885,High Demand,Low Presence,Potential Expansion
+Uttar Pradesh,5464535.79,-31709.090000000004,447,134,5,40780.11783582089,-0.5802705155308353,Low Demand,High Presence,Deprioritize
+Madhya Pradesh,1919311.22,-39590.73,157,45,2,42651.36044444444,-2.0627571801513254,Low Demand,High Presence,Deprioritize
